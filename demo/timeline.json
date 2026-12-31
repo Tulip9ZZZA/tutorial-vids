@@ -1,0 +1,337 @@
+{
+  "sop_id": "SOP-DEMO-001",
+  "title": "Deploy your first widget",
+  "aspect_ratio": "16:9",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "output_mode": "both",
+  "language": "en",
+  "voice": "en-US-AriaNeural",
+  "presenter": "atlas",
+  "no_presenter": false,
+  "duration": 38.144,
+  "scenes": [
+    {
+      "id": "S01",
+      "chapter": "Intro",
+      "title": "Meet the widget console",
+      "script_plain": "Welcome to the **Widget Console**... In the next ninety seconds you will ship your first widget, following this standard operating procedure step by step.",
+      "script_ssml": "<speak>Welcome to the **Widget Console** <break time=\"420ms\"/>  In the next ninety seconds you will ship your first widget, following this standard operating procedure step by step.</speak>",
+      "start_sec": 0.0,
+      "end_sec": 10.064,
+      "visual_source": "user_shot",
+      "shot_path": "shots/S01.png",
+      "capture": null,
+      "callouts": [
+        {
+          "bbox": [
+            1560.0,
+            850.0,
+            220.0,
+            74.0
+          ],
+          "label": "Deploy widget",
+          "start_sec": 3.284,
+          "end_sec": 8.759,
+          "tone": "amber",
+          "suppressed": false
+        }
+      ],
+      "captions": [
+        {
+          "text": "Welcome to the Widget Console.",
+          "highlight_words": [
+            "Widget Console"
+          ],
+          "start_sec": 0.0,
+          "end_sec": 4.598
+        },
+        {
+          "text": "You will ship your first widget in ninety seconds.",
+          "highlight_words": [
+            "first widget"
+          ],
+          "start_sec": 4.598,
+          "end_sec": 9.197
+        }
+      ],
+      "presenter_pose": "greeting",
+      "audio_path": "audio/S01.wav",
+      "viseme_track": []
+    },
+    {
+      "id": "S02",
+      "chapter": "Setup",
+      "title": "Open the deploy console",
+      "script_plain": "Open the deploy console from the operations menu... The environment chip must read Production before you continue.",
+      "script_ssml": "<speak>Open the deploy console from the operations menu <break time=\"420ms\"/>  The environment chip must read Production before you continue.</speak>",
+      "start_sec": 10.064,
+      "end_sec": 18.376,
+      "visual_source": "user_shot",
+      "shot_path": "shots/S02.png",
+      "capture": {
+        "url": "fixtures/widget_console.html",
+        "state": null,
+        "wait": 1.0,
+        "actions": [],
+        "mask": [
+          ".pii-email"
+        ],
+        "spot": [
+          "#nav-deploy:Deploy_nav",
+          "#env-chip:Production_chip"
+        ]
+      },
+      "callouts": [
+        {
+          "bbox": [
+            24.0,
+            160.0,
+            272.0,
+            56.0
+          ],
+          "label": "Deploy nav",
+          "start_sec": 11.662,
+          "end_sec": 22.326,
+          "tone": "amber",
+          "suppressed": false
+        },
+        {
+          "bbox": [
+            376.0,
+            40.0,
+            231.0,
+            44.0
+          ],
+          "label": "Production chip",
+          "start_sec": 14.06,
+          "end_sec": 24.724,
+          "tone": "amber",
+          "suppressed": false
+        }
+      ],
+      "captions": [
+        {
+          "text": "Open the deploy console from the operations menu.",
+          "highlight_words": [
+            "deploy console"
+          ],
+          "start_sec": 10.064,
+          "end_sec": 14.017
+        },
+        {
+          "text": "The environment chip must read Production.",
+          "highlight_words": [
+            "Production"
+          ],
+          "start_sec": 14.017,
+          "end_sec": 18.056
+        }
+      ],
+      "presenter_pose": "open_reveal",
+      "audio_path": "audio/S02.wav",
+      "viseme_track": []
+    },
+    {
+      "id": "S03",
+      "chapter": "Deploy",
+      "title": "Fill the deploy form",
+      "script_plain": "Fill the deploy form with the widget name and target region... Then press the Run deploy button once.",
+      "script_ssml": "<speak>Fill the deploy form with the widget name and target region <break time=\"420ms\"/>  Then press the Run deploy button once.</speak>",
+      "start_sec": 18.376,
+      "end_sec": 25.728,
+      "visual_source": "user_shot",
+      "shot_path": "shots/S03.png",
+      "capture": {
+        "url": "fixtures/widget_console.html",
+        "state": null,
+        "wait": 0.8,
+        "actions": [
+          {
+            "click": "#nav-deploy",
+            "fill": null,
+            "wait": null,
+            "press": null
+          },
+          {
+            "click": null,
+            "fill": null,
+            "wait": 0.6,
+            "press": null
+          }
+        ],
+        "mask": [],
+        "spot": [
+          "#deploy-button:Run_button",
+          "#widget-name:Widget_name_field"
+        ]
+      },
+      "callouts": [
+        {
+          "bbox": [
+            418.0,
+            506.0,
+            222.7,
+            64.0
+          ],
+          "label": "Run button",
+          "start_sec": 19.782,
+          "end_sec": 38.758,
+          "tone": "amber",
+          "suppressed": false
+        },
+        {
+          "bbox": [
+            418.0,
+            320.0,
+            816.0,
+            54.0
+          ],
+          "label": "Widget name field",
+          "start_sec": 21.892,
+          "end_sec": 40.868,
+          "tone": "amber",
+          "suppressed": false
+        }
+      ],
+      "captions": [
+        {
+          "text": "Fill the widget name and target region.",
+          "highlight_words": [
+            "widget name",
+            "target region"
+          ],
+          "start_sec": 18.376,
+          "end_sec": 21.776
+        },
+        {
+          "text": "Then press the Run deploy button once.",
+          "highlight_words": [
+            "Run deploy"
+          ],
+          "start_sec": 21.776,
+          "end_sec": 25.408
+        }
+      ],
+      "presenter_pose": "count_3",
+      "audio_path": "audio/S03.wav",
+      "viseme_track": []
+    },
+    {
+      "id": "S04",
+      "chapter": "Verify",
+      "title": "Watch the pipeline finish",
+      "script_plain": "The pipeline streams build, test, and ship stages... Do not close the tab while the progress bar is moving.",
+      "script_ssml": "<speak>The pipeline streams build, test, and ship stages <break time=\"420ms\"/>  Do not close the tab while the progress bar is moving.</speak>",
+      "start_sec": 25.728,
+      "end_sec": 34.208,
+      "visual_source": "user_shot",
+      "shot_path": "shots/S04.png",
+      "capture": null,
+      "callouts": [
+        {
+          "bbox": [
+            1560.0,
+            850.0,
+            220.0,
+            74.0
+          ],
+          "label": "Pipeline progress",
+          "start_sec": 30.122,
+          "end_sec": 56.45,
+          "tone": "amber",
+          "suppressed": false
+        },
+        {
+          "bbox": [
+            160.0,
+            430.0,
+            1360.0,
+            64.0
+          ],
+          "label": "Build stage",
+          "start_sec": 26.774,
+          "end_sec": 53.102,
+          "tone": "amber",
+          "suppressed": false
+        }
+      ],
+      "captions": [
+        {
+          "text": "The pipeline streams build, test, ship stages.",
+          "highlight_words": [
+            "build, test, ship"
+          ],
+          "start_sec": 25.728,
+          "end_sec": 29.913
+        },
+        {
+          "text": "Do not close the tab while the progress bar moves.",
+          "highlight_words": [
+            "progress bar"
+          ],
+          "start_sec": 29.913,
+          "end_sec": 33.888
+        }
+      ],
+      "presenter_pose": "framing",
+      "audio_path": "audio/S04.wav",
+      "viseme_track": []
+    },
+    {
+      "id": "S05",
+      "chapter": "Wrap",
+      "title": "Your widget is live",
+      "script_plain": "Your widget is live and the audit log has your name on it... ขั้นตอนง่าย ๆ เพียงเท่านี้ ใครในทีมก็ทำตามได้ทันทีครับ",
+      "script_ssml": "<speak>Your widget is live and the audit log has your name on it <break time=\"420ms\"/>  ขั้นตอนง่าย ๆ เพียงเท่านี้ ใครในทีมก็ทำตามได้ทันทีครับ</speak>",
+      "start_sec": 34.208,
+      "end_sec": 38.144,
+      "visual_source": "user_shot",
+      "shot_path": "shots/S05.png",
+      "capture": null,
+      "callouts": [
+        {
+          "bbox": [
+            1560.0,
+            850.0,
+            220.0,
+            74.0
+          ],
+          "label": "Primary action",
+          "start_sec": 34.995,
+          "end_sec": 69.803,
+          "tone": "amber",
+          "suppressed": false
+        }
+      ],
+      "captions": [
+        {
+          "text": "Your widget is live and the audit log is stamped.",
+          "highlight_words": [
+            "live",
+            "audit log"
+          ],
+          "start_sec": 34.208,
+          "end_sec": 36.504
+        },
+        {
+          "text": "เท่านี้ก็เสร็จ — ใครในทีมก็ทำตามได้ทันที",
+          "highlight_words": [
+            "ทำตามได้ทันที"
+          ],
+          "start_sec": 36.504,
+          "end_sec": 38.144
+        }
+      ],
+      "presenter_pose": "open_reveal",
+      "audio_path": "audio/S05.wav",
+      "viseme_track": []
+    }
+  ],
+  "audio_master": "audio/master.wav",
+  "generated_by": "tutorial-vids 0.1.0",
+  "created": "2026-12-31"
+}

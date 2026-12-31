@@ -1,0 +1,14 @@
+{
+  "callouts": [
+    {
+      "label": "Primary action",
+      "bbox": [
+        1560,
+        850,
+        220,
+        74
+      ],
+      "tone": "amber"
+    }
+  ]
+}

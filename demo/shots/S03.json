@@ -1,0 +1,24 @@
+{
+  "callouts": [
+    {
+      "label": "Run button",
+      "bbox": [
+        418,
+        506,
+        222.7,
+        64
+      ],
+      "tone": "amber"
+    },
+    {
+      "label": "Widget name field",
+      "bbox": [
+        418,
+        320,
+        816,
+        54
+      ],
+      "tone": "amber"
+    }
+  ]
+}

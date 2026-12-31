@@ -1,0 +1,24 @@
+{
+  "callouts": [
+    {
+      "label": "Pipeline progress",
+      "bbox": [
+        1560.0,
+        850.0,
+        220.0,
+        74.0
+      ],
+      "tone": "amber"
+    },
+    {
+      "label": "Build stage",
+      "bbox": [
+        160.0,
+        430.0,
+        1360.0,
+        64.0
+      ],
+      "tone": "amber"
+    }
+  ]
+}

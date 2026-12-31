@@ -1,0 +1,861 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 680" width="980" height="680" id="character-view-atlas-8view">
+  <defs>
+    <!-- Soft Contact & Ground Ambient Shadow -->
+    <radialGradient id="shadowGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E242B" stop-opacity="0.32" />
+      <stop offset="65%" stop-color="#1E242B" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#1E242B" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Tailored Charcoal-Navy Suit Shading -->
+    <linearGradient id="suitShade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1A2433" />
+      <stop offset="18%" stop-color="#273449" />
+      <stop offset="50%" stop-color="#33435C" />
+      <stop offset="82%" stop-color="#273449" />
+      <stop offset="100%" stop-color="#17202E" />
+    </linearGradient>
+
+    <linearGradient id="suitSideR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#17202E" />
+      <stop offset="40%" stop-color="#273449" />
+      <stop offset="85%" stop-color="#364761" />
+      <stop offset="100%" stop-color="#222E40" />
+    </linearGradient>
+    <linearGradient id="suitSideL" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#17202E" />
+      <stop offset="40%" stop-color="#273449" />
+      <stop offset="85%" stop-color="#364761" />
+      <stop offset="100%" stop-color="#222E40" />
+    </linearGradient>
+
+    <linearGradient id="suitBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#17202E" />
+      <stop offset="22%" stop-color="#243043" />
+      <stop offset="50%" stop-color="#2E3D54" />
+      <stop offset="78%" stop-color="#243043" />
+      <stop offset="100%" stop-color="#151D2A" />
+    </linearGradient>
+
+    <!-- Suit Sleeves -->
+    <linearGradient id="suitSleeveL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#33435C" />
+      <stop offset="100%" stop-color="#1C2636" />
+    </linearGradient>
+    <linearGradient id="suitSleeveR" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#33435C" />
+      <stop offset="100%" stop-color="#1C2636" />
+    </linearGradient>
+
+    <!-- Suit Trousers -->
+    <linearGradient id="trouserGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#182230" />
+      <stop offset="45%" stop-color="#2A384E" />
+      <stop offset="100%" stop-color="#161F2D" />
+    </linearGradient>
+
+    <!-- Tie Gradient -->
+    <linearGradient id="tieGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9E242B" />
+      <stop offset="100%" stop-color="#6E141A" />
+    </linearGradient>
+
+    <!-- Dress Shoe Leather -->
+    <linearGradient id="shoeLeather" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2B2422" />
+      <stop offset="100%" stop-color="#151211" />
+    </linearGradient>
+
+    <!-- Beard Soft Volume Gradient -->
+    <linearGradient id="beardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#242830" />
+      <stop offset="100%" stop-color="#121417" />
+    </linearGradient>
+
+    <!-- Curly Volume Gradient -->
+    <radialGradient id="curlyHairGrad" cx="50%" cy="38%" r="56%">
+      <stop offset="0%" stop-color="#282F3B" />
+      <stop offset="55%" stop-color="#1B2028" />
+      <stop offset="100%" stop-color="#111317" />
+    </radialGradient>
+
+    <style>
+      .title { font: 700 16px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #181B20; }
+      .sub { font: 400 10.5px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #52606D; }
+      .badge { font: 600 9.5px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #1F2933; }
+      .rail { font: 600 8.5px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #7B8794; letter-spacing: 0.4px; }
+      .deg { font: 700 11px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #181B20; }
+      .vname { font: 500 9.5px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #52606D; }
+      .guide { stroke: #CBD2D9; stroke-width: 0.8; stroke-dasharray: 4 3; }
+      .ground { stroke: #9AA5B1; stroke-width: 1; }
+      .cell-bg { fill: #FFFFFF; stroke: #E4E7EB; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <!-- Sheet Background -->
+  <rect x="0" y="0" width="980" height="680" fill="#F5F7FA" />
+
+  <!-- Header -->
+  <g id="sheet-header">
+    <rect x="0" y="0" width="980" height="54" fill="#FFFFFF" />
+    <line x1="0" y1="54" x2="980" y2="54" stroke="#D9E2EC" stroke-width="1" />
+    <text x="20" y="25" class="title">2D Character View Atlas - 360&#176; Turnaround (8 Views, 45&#176; Intervals)</text>
+    <text x="20" y="42" class="sub">Mode: Orthographic  |  Camera Elevation: 0&#176; (Eye-Level)  |  Camera Roll: 0&#176;  |  Outfit: Tailored Charcoal-Navy Suit  |  Style Lock: Same Bro (No Tasweer)</text>
+    <rect x="748" y="16" width="212" height="22" rx="4" fill="#EEF2F6" stroke="#CBD2D9" stroke-width="0.9" />
+    <text x="854" y="30.5" text-anchor="middle" class="badge">SRC: char-front-suit  |  STRICT NO TASWEER</text>
+  </g>
+
+  <!-- Cell Backgrounds: Row 1 (0, 45, 90, 135) -->
+  <rect x="80" y="64" width="206" height="278" rx="6" class="cell-bg" />
+  <rect x="300" y="64" width="206" height="278" rx="6" class="cell-bg" />
+  <rect x="520" y="64" width="206" height="278" rx="6" class="cell-bg" />
+  <rect x="740" y="64" width="206" height="278" rx="6" class="cell-bg" />
+
+  <!-- Cell Backgrounds: Row 2 (180, 225, 270, 315) -->
+  <rect x="80" y="356" width="206" height="278" rx="6" class="cell-bg" />
+  <rect x="300" y="356" width="206" height="278" rx="6" class="cell-bg" />
+  <rect x="520" y="356" width="206" height="278" rx="6" class="cell-bg" />
+  <rect x="740" y="356" width="206" height="278" rx="6" class="cell-bg" />
+
+  <!-- Alignment Guides: Row 1 (origin y=66 -> head=77, jaw=145.5, collar=152, hem=284, ground=302) -->
+  <g id="guides-row-1">
+    <line x1="72" y1="77" x2="956" y2="77" class="guide" />
+    <line x1="72" y1="145.5" x2="956" y2="145.5" class="guide" />
+    <line x1="72" y1="152" x2="956" y2="152" class="guide" />
+    <line x1="72" y1="284" x2="956" y2="284" class="guide" />
+    <line x1="72" y1="302" x2="956" y2="302" class="ground" />
+    <text x="66" y="80" text-anchor="end" class="rail">CROWN</text>
+    <text x="66" y="148" text-anchor="end" class="rail">CHIN</text>
+    <text x="66" y="158" text-anchor="end" class="rail">COLLAR</text>
+    <text x="66" y="287" text-anchor="end" class="rail">CUFF</text>
+    <text x="66" y="305" text-anchor="end" class="rail">GROUND</text>
+  </g>
+
+  <!-- Alignment Guides: Row 2 (origin y=358 -> head=369, jaw=437.5, collar=444, hem=576, ground=594) -->
+  <g id="guides-row-2">
+    <line x1="72" y1="369" x2="956" y2="369" class="guide" />
+    <line x1="72" y1="437.5" x2="956" y2="437.5" class="guide" />
+    <line x1="72" y1="444" x2="956" y2="444" class="guide" />
+    <line x1="72" y1="576" x2="956" y2="576" class="guide" />
+    <line x1="72" y1="594" x2="956" y2="594" class="ground" />
+    <text x="66" y="372" text-anchor="end" class="rail">CROWN</text>
+    <text x="66" y="440" text-anchor="end" class="rail">CHIN</text>
+    <text x="66" y="450" text-anchor="end" class="rail">COLLAR</text>
+    <text x="66" y="579" text-anchor="end" class="rail">CUFF</text>
+    <text x="66" y="597" text-anchor="end" class="rail">GROUND</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- 0 DEG - FRONT                                                         -->
+  <!-- ===================================================================== -->
+  <g id="view-000" transform="translate(83, 66)">
+    <ellipse cx="100" cy="236" rx="66" ry="9" fill="url(#shadowGrad)" />
+    <!-- Dress Shoes (Front) -->
+    <g id="v000-shoes">
+      <g>
+        <path d="M 66 232.5 Q 78 235.5 90 232.5 L 90 235 Q 78 237.5 66 235 Z" fill="#100E0E" />
+        <path d="M 67 232.5 C 66.5 226, 71.5 222.5, 78 222.5 C 84.5 222.5, 89.5 226, 89 232.5 Q 78 234.8 67 232.5 Z" fill="url(#shoeLeather)" stroke="#121010" stroke-width="0.7" />
+        <path d="M 71 229.5 Q 78 227 85 229.5" fill="none" stroke="#473E3B" stroke-width="0.8" stroke-linecap="round" />
+        <line x1="75" y1="225" x2="81" y2="225" stroke="#0C0A0A" stroke-width="0.9" stroke-linecap="round" />
+        <line x1="75.5" y1="226.8" x2="80.5" y2="226.8" stroke="#0C0A0A" stroke-width="0.9" stroke-linecap="round" />
+      </g>
+      <g>
+        <path d="M 110 232.5 Q 122 235.5 134 232.5 L 134 235 Q 122 237.5 110 235 Z" fill="#100E0E" />
+        <path d="M 111 232.5 C 110.5 226, 115.5 222.5, 122 222.5 C 128.5 222.5, 133.5 226, 133 232.5 Q 122 234.8 111 232.5 Z" fill="url(#shoeLeather)" stroke="#121010" stroke-width="0.7" />
+        <path d="M 115 229.5 Q 122 227 129 229.5" fill="none" stroke="#473E3B" stroke-width="0.8" stroke-linecap="round" />
+        <line x1="119" y1="225" x2="125" y2="225" stroke="#0C0A0A" stroke-width="0.9" stroke-linecap="round" />
+        <line x1="119.5" y1="226.8" x2="124.5" y2="226.8" stroke="#0C0A0A" stroke-width="0.9" stroke-linecap="round" />
+      </g>
+    </g>
+    <!-- Suit Trousers -->
+    <g>
+      <path d="M 70 158 L 130 158 L 132 224 Q 122 226 111 224 L 103 175 L 97 175 L 89 224 Q 78 226 68 224 Z" fill="url(#trouserGrad)" stroke="#141C28" stroke-width="1.1" stroke-linejoin="round" />
+      <path d="M 80 168 L 78 223" stroke="#3F5069" stroke-width="0.9" opacity="0.65" />
+      <path d="M 120 168 L 122 223" stroke="#3F5069" stroke-width="0.9" opacity="0.65" />
+      <path d="M 97 175 L 100 168 L 103 175" fill="none" stroke="#111824" stroke-width="1" />
+    </g>
+    <!-- Hands (peek below cuffs) -->
+    <g>
+      <ellipse cx="52" cy="155" rx="6.2" ry="5.8" fill="#FADBC2" />
+      <circle cx="56.2" cy="152.5" r="2.8" fill="#ECC3A3" />
+      <ellipse cx="148" cy="155" rx="6.2" ry="5.8" fill="#FADBC2" />
+      <circle cx="143.8" cy="152.5" r="2.8" fill="#ECC3A3" />
+    </g>
+    <!-- Shirt Collar Back -->
+    <path d="M 88 85 C 88 79, 112 79, 112 85 L 111 89 C 111 83, 89 83, 89 89 Z" fill="#DDE4EC" />
+    <!-- Neck (verbatim) -->
+    <g>
+      <path d="M 93 68 C 92.5 74.5, 91.5 81.5, 90 89 C 97 90.5, 103 90.5, 110 89 C 108.5 81.5, 107.5 74.5, 107 68 Z" fill="#FADBC2" />
+      <path d="M 92 69 C 96 75, 104 75, 108 69 C 105 73.5, 95 73.5, 92 69 Z" fill="#D89E78" opacity="0.45" />
+    </g>
+    <!-- Head & Ears (verbatim, No Tasweer) -->
+    <g>
+      <ellipse cx="100" cy="56" rx="20" ry="22.5" fill="#FADBC2" />
+      <path d="M 79.5 54 C 77 55, 76.5 60, 79 63 C 80 63.5, 80.5 62, 80.5 60 Z" fill="#F0C7A6" stroke="#DBA47E" stroke-width="0.8" />
+      <path d="M 120.5 54 C 123 55, 123.5 60, 121 63 C 120 63.5, 119.5 62, 119.5 60 Z" fill="#F0C7A6" stroke="#DBA47E" stroke-width="0.8" />
+    </g>
+    <!-- Beard (verbatim) -->
+    <g>
+      <path d="M 79 55 C 80 62, 83 70, 90 74.5 C 94 77.5, 106 77.5, 110 74.5 C 117 70, 120 62, 121 55 C 120 62, 116 70.5, 108 73.5 C 104 75, 96 75, 92 73.5 C 84 70.5, 80 62, 79 55 Z" fill="url(#beardGrad)" />
+      <path d="M 91 71.5 C 93 76.5, 97 79.5, 100 79.5 C 103 79.5, 107 76.5, 109 71.5 C 105 74.5, 95 74.5, 91 71.5 Z" fill="#121417" />
+      <polygon points="78.5,50 80,56 79,56" fill="#1B1E24" />
+      <polygon points="121.5,50 120,56 121,56" fill="#1B1E24" />
+    </g>
+    <!-- Curly Hair (verbatim) -->
+    <g>
+      <path d="M 78 51 C 77 44, 82 38, 86 36 L 85 46 C 82 50, 79 54, 78 51 Z" fill="#16181D" />
+      <path d="M 122 51 C 123 44, 118 38, 114 36 L 115 46 C 118 50, 121 54, 122 51 Z" fill="#16181D" />
+      <path d="M 72 52 C 67 47, 66 38, 70 32 C 68 26, 73 20, 79 17 C 84 13, 91 12, 97 14 C 100 11, 106 11, 110 14 C 116 13, 123 17, 127 22 C 133 26, 134 35, 130 42 C 134 48, 131 56, 127 61 C 123 66, 119 65, 116 60 C 112 55, 113 49, 109 46 C 105 45, 103 48, 100 48 C 97 48, 95 45, 91 46 C 87 49, 88 55, 84 60 C 81 65, 77 66, 73 61 C 69 56, 68 49, 72 52 Z" fill="url(#curlyHairGrad)" />
+      <g fill="#1B2028">
+        <path d="M 83 18 C 84 12, 92 11, 95 16 C 91 17, 86 19, 83 18 Z" />
+        <path d="M 94 14 C 98 8, 106 9, 108 15 C 103 16, 98 16, 94 14 Z" />
+        <path d="M 107 14 C 112 9, 120 12, 120 18 C 116 19, 111 17, 107 14 Z" />
+        <path d="M 74 24 C 67 22, 65 31, 71 34 C 71 30, 72 26, 74 24 Z" />
+        <path d="M 68 35 C 62 37, 63 47, 70 48 C 69 43, 68 39, 68 35 Z" />
+        <path d="M 69 49 C 64 52, 67 61, 74 61 C 72 56, 70 52, 69 49 Z" />
+        <path d="M 126 24 C 133 22, 135 31, 129 34 C 129 30, 128 26, 126 24 Z" />
+        <path d="M 132 35 C 138 37, 137 47, 130 48 C 131 43, 132 39, 132 35 Z" />
+        <path d="M 131 49 C 136 52, 133 61, 126 61 C 128 56, 130 52, 131 49 Z" />
+      </g>
+      <g fill="#272E3A">
+        <path d="M 76 28 C 82 22, 91 22, 93 28 C 88 32, 80 34, 76 28 Z" />
+        <path d="M 73 38 C 79 33, 87 36, 88 42 C 82 45, 75 44, 73 38 Z" />
+        <path d="M 74 48 C 80 46, 86 50, 85 57 C 79 58, 75 54, 74 48 Z" />
+        <path d="M 124 28 C 118 22, 109 22, 107 28 C 112 32, 120 34, 124 28 Z" />
+        <path d="M 127 38 C 121 33, 113 36, 112 42 C 118 45, 125 44, 127 38 Z" />
+        <path d="M 126 48 C 120 46, 114 50, 115 57 C 121 58, 125 54, 126 48 Z" />
+        <path d="M 91 20 C 97 16, 105 16, 109 22 C 103 25, 96 25, 91 20 Z" />
+        <path d="M 96 26 C 101 22, 108 23, 110 29 C 104 32, 98 31, 96 26 Z" />
+      </g>
+      <path d="M 77 48 C 74 55, 78 63, 83 62 C 85 58, 83 52, 79 50 Z" fill="#1C2129" />
+      <path d="M 78 50 C 76 56, 80 61, 82 59 C 83 55, 81 52, 78 50 Z" fill="#2E3746" />
+      <path d="M 83 45 C 80 54, 86 63, 91 60 C 92 55, 88 49, 85 46 Z" fill="#181C23" />
+      <path d="M 85 47 C 82 53, 87 59, 90 57 C 90 53, 87 49, 85 47 Z" fill="#28303D" />
+      <path d="M 89 44 C 88 53, 95 61, 98 56 C 99 51, 95 46, 91 44 Z" fill="#212732" />
+      <path d="M 91 46 C 90 52, 95 57, 97 54 C 97 50, 94 47, 91 46 Z" fill="#323B4A" />
+      <path d="M 99 44 C 98 51, 103 58, 107 55 C 108 51, 104 46, 100 44 Z" fill="#212732" />
+      <path d="M 101 46 C 100 51, 104 56, 106 53 C 106 50, 103 47, 101 46 Z" fill="#323B4A" />
+      <path d="M 106 45 C 104 54, 111 63, 115 59 C 116 54, 112 49, 108 46 Z" fill="#181C23" />
+      <path d="M 108 47 C 106 53, 111 59, 113 57 C 113 53, 110 49, 108 47 Z" fill="#28303D" />
+      <path d="M 115 48 C 113 55, 118 63, 122 61 C 124 57, 121 52, 117 50 Z" fill="#1C2129" />
+      <path d="M 117 50 C 115 56, 119 60, 121 58 C 121 55, 119 52, 117 50 Z" fill="#2E3746" />
+      <g stroke="#3E4859" stroke-width="1.3" fill="none" stroke-linecap="round">
+        <path d="M 85 18 C 90 14, 96 17, 94 22" />
+        <path d="M 98 15 C 104 12, 109 16, 107 21" />
+        <path d="M 110 17 C 116 15, 119 20, 117 24" />
+        <path d="M 75 27 C 70 30, 71 37, 77 37" />
+        <path d="M 73 39 C 68 42, 70 48, 75 48" />
+        <path d="M 74 51 C 70 54, 72 61, 78 59" />
+        <path d="M 125 27 C 130 30, 129 37, 123 37" />
+        <path d="M 127 39 C 132 42, 130 48, 125 48" />
+        <path d="M 126 51 C 130 54, 128 61, 122 59" />
+        <path d="M 88 28 C 93 25, 99 28, 97 34" stroke-width="1.1" />
+        <path d="M 103 28 C 108 25, 114 28, 112 34" stroke-width="1.1" />
+        <path d="M 94 36 C 99 33, 106 35, 104 41" stroke-width="1.1" />
+        <path d="M 82 55 Q 85 61 88 57" stroke="#333D4D" stroke-width="1.2" />
+        <path d="M 93 53 Q 96 59 98 54" stroke="#333D4D" stroke-width="1.2" />
+        <path d="M 103 53 Q 106 59 108 55" stroke="#333D4D" stroke-width="1.2" />
+        <path d="M 113 55 Q 116 61 118 57" stroke="#333D4D" stroke-width="1.2" />
+      </g>
+    </g>
+    <!-- Suit Jacket + Long Sleeves + Shirt + Tie -->
+    <g>
+      <!-- Long Sleeves + White Cuffs -->
+      <path d="M 76 88 C 66 91, 58 95, 55 103 Q 45 128 47 148 L 59 149 Q 60 130 69 116 Z" fill="url(#suitSleeveL)" stroke="#141C28" stroke-width="1.1" stroke-linejoin="round" />
+      <path d="M 47.5 148 L 58.5 149 L 58 152.5 L 48 151.5 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.7" />
+      <path d="M 124 88 C 134 91, 142 95, 145 103 Q 155 128 153 148 L 141 149 Q 140 130 131 116 Z" fill="url(#suitSleeveR)" stroke="#141C28" stroke-width="1.1" stroke-linejoin="round" />
+      <path d="M 152.5 148 L 141.5 149 L 142 152.5 L 152 151.5 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.7" />
+      <!-- Jacket Body -->
+      <path d="M 86 86 C 77 88, 66 92, 62 98 L 69 124 L 66 164 Q 82 169 97 166 L 100 160 L 103 166 Q 118 169 134 164 L 131 124 L 138 98 C 134 92, 123 88, 114 86 Z" fill="url(#suitShade)" stroke="#141C28" stroke-width="1.2" stroke-linejoin="round" />
+      <!-- White Dress Shirt V -->
+      <polygon points="89,86 111,86 100,127" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.7" />
+      <!-- Tie -->
+      <polygon points="97.5,89 102.5,89 101.8,94 98.2,94" fill="#7F161D" />
+      <polygon points="98.3,94 101.7,94 103.2,118 100,126 96.8,118" fill="url(#tieGrad)" />
+      <!-- Shirt Collar Points -->
+      <polygon points="89,86 99,91 93,95 87,89" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8" stroke-linejoin="round" />
+      <polygon points="111,86 101,91 107,95 113,89" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8" stroke-linejoin="round" />
+      <!-- Notched Lapels -->
+      <path d="M 88 86 L 80 100 L 84 103 L 81 107 L 99 129 L 97 125 L 88 86 Z" fill="#1F2B3D" stroke="#475569" stroke-width="0.8" stroke-linejoin="round" />
+      <path d="M 112 86 L 120 100 L 116 103 L 119 107 L 101 129 L 103 125 L 112 86 Z" fill="#1F2B3D" stroke="#475569" stroke-width="0.8" stroke-linejoin="round" />
+      <!-- Center Front Overlap & Buttons -->
+      <line x1="100" y1="128" x2="100" y2="160" stroke="#141C28" stroke-width="1" />
+      <circle cx="100" cy="133" r="1.7" fill="#111827" stroke="#64748B" stroke-width="0.6" />
+      <circle cx="100" cy="147" r="1.7" fill="#111827" stroke="#64748B" stroke-width="0.6" />
+      <!-- Breast Pocket + Pocket Square (wearer's left = viewer-right) -->
+      <polygon points="113,107 120,103.5 123,107" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.5" />
+      <line x1="112" y1="107.5" x2="124" y2="107.5" stroke="#475569" stroke-width="1.3" stroke-linecap="round" />
+      <!-- Hip Flap Pockets -->
+      <line x1="72" y1="147" x2="86" y2="148.5" stroke="#475569" stroke-width="1.2" stroke-linecap="round" />
+      <line x1="128" y1="147" x2="114" y2="148.5" stroke="#475569" stroke-width="1.2" stroke-linecap="round" />
+    </g>
+    <text x="100" y="258" text-anchor="middle" class="deg">0&#176;</text>
+    <text x="100" y="270" text-anchor="middle" class="vname">Front (Suit)</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- 45 DEG - FRONT THREE-QUARTER RIGHT (wearer's left pocket foreshortened)-->
+  <!-- ===================================================================== -->
+  <g id="view-045" transform="translate(303, 66)">
+    <ellipse cx="100" cy="236" rx="58" ry="8.5" fill="url(#shadowGrad)" />
+    <!-- Far Dress Shoe -->
+    <g>
+      <path d="M 106 232.5 Q 119 235 133 232.5 L 133 234.5 Q 119 237 106 234.5 Z" fill="#100E0E" />
+      <path d="M 107 232.5 C 107 226, 112 222.5, 119 222.5 C 126 222.5, 132 226.5, 132.5 232.5 Q 119 234.5 107 232.5 Z" fill="#1A1615" stroke="#100E0E" stroke-width="0.7" />
+    </g>
+    <!-- Far Leg -->
+    <path d="M 104 158 L 127 158 L 127 223 Q 117 225 107 223 L 103 175 Z" fill="#1B2534" stroke="#121924" stroke-width="1.1" />
+    <!-- Far Arm (long suit sleeve + cuff + hand) -->
+    <path d="M 124 94 Q 140 120 140 148 L 130 148 Q 130 126 121 112 Z" fill="#1B2534" stroke="#121924" stroke-width="1.1" />
+    <path d="M 130.5 148 L 139.5 148 L 139 151.5 L 131 151.5 Z" fill="#E2E8F0" stroke="#94A3B8" stroke-width="0.6" />
+    <ellipse cx="135.5" cy="154" rx="5.5" ry="5.5" fill="#ECC3A3" />
+    <!-- Near Dress Shoe (pointing 3/4 right) -->
+    <g>
+      <path d="M 71 232.5 Q 87 235.5 102 232.5 L 102 235 Q 87 237.5 71 235 Z" fill="#100E0E" />
+      <path d="M 72 232.5 C 72 225.5, 76.5 222, 83.5 222 C 92.5 222, 100 226.5, 101.5 232.5 Q 87 234.8 72 232.5 Z" fill="url(#shoeLeather)" stroke="#121010" stroke-width="0.7" />
+      <path d="M 85 227.5 Q 92 227 98 229.5" fill="none" stroke="#473E3B" stroke-width="0.8" stroke-linecap="round" />
+      <line x1="85" y1="224.8" x2="90.5" y2="225.3" stroke="#0C0A0A" stroke-width="0.9" stroke-linecap="round" />
+      <line x1="86" y1="226.6" x2="91.5" y2="227.1" stroke="#0C0A0A" stroke-width="0.9" stroke-linecap="round" />
+    </g>
+    <!-- Near Leg -->
+    <path d="M 71 158 L 105 158 L 97 224 Q 84 226 71 224 Z" fill="url(#trouserGrad)" stroke="#141C28" stroke-width="1.1" stroke-linejoin="round" />
+    <path d="M 86 168 L 84 223" stroke="#3F5069" stroke-width="0.9" opacity="0.65" />
+    <!-- Collar Back & Neck (verbatim) -->
+    <path d="M 88 85 C 88 79, 110 79, 110 85 L 109 89 C 109 83, 89 83, 89 89 Z" fill="#DDE4EC" />
+    <path d="M 92 68 C 91.5 74.5, 90.5 81.5, 89.5 89 C 96 90.5, 104 90.5, 110 89 C 108 81.5, 107.5 74.5, 106.5 68 Z" fill="#FADBC2" />
+    <path d="M 92 69 C 96.5 75, 103.5 75, 107.5 69 C 104.5 73.5, 95.5 73.5, 92 69 Z" fill="#D89E78" opacity="0.45" />
+    <!-- Head, Ear, Beard, Curly Hair (verbatim) -->
+    <ellipse cx="101" cy="56" rx="19" ry="22.5" fill="#FADBC2" />
+    <path d="M 82 54 C 79.5 55, 79 60.5, 81.5 63.2 C 82.8 63.5, 83.2 61.5, 83.2 59.5 Z" fill="#F0C7A6" stroke="#DBA47E" stroke-width="0.8" />
+    <path d="M 82 54 C 82.5 62, 86.5 70.5, 95 75 C 101 78, 110 77.5, 115 73.5 C 118.5 70, 120 63, 120 57 C 119 63, 116.5 69, 111.5 72.5 C 107 75, 100 75, 95 73 C 87.5 70, 83.5 62, 82 54 Z" fill="url(#beardGrad)" />
+    <path d="M 96 71.5 C 98 76.5, 103 79.5, 106 79.5 C 109.5 79.5, 113 76.5, 114.5 71.5 C 110.5 74.5, 100.5 74.5, 96 71.5 Z" fill="#121417" />
+    <polygon points="81.5,49 83,56 82,56" fill="#1B1E24" />
+    <g>
+      <path d="M 80 51 C 79 44, 83 38, 88 35 L 86 47 C 83 51, 80.5 54, 80 51 Z" fill="#16181D" />
+      <path d="M 70 53 C 64 47, 64 38, 69 31 C 68 24, 74 18, 81 15 C 88 11, 96 11, 103 13 C 109 11, 116 14, 121 19 C 127 23, 129 31, 126 39 C 129 45, 127 52, 123 55 C 120 51, 117 47, 112 45 C 107 44, 103 47, 98 47 C 93 47, 90 44, 86 48 C 83 52, 82 58, 79 62 C 75 64, 71 60, 70 53 Z" fill="url(#curlyHairGrad)" />
+      <g fill="#1B2028">
+        <path d="M 80 18 C 82 11, 91 10, 95 16 C 90 17, 84 19, 80 18 Z" />
+        <path d="M 94 14 C 99 8, 108 9, 110 15 C 104 16, 98 16, 94 14 Z" />
+        <path d="M 108 15 C 114 11, 121 15, 121 20 C 117 20, 112 18, 108 15 Z" />
+        <path d="M 71 25 C 65 24, 63 33, 69 36 C 69 31, 70 27, 71 25 Z" />
+        <path d="M 67 37 C 61 40, 62 50, 69 51 C 68 46, 67 41, 67 37 Z" />
+        <path d="M 69 51 C 65 55, 68 63, 75 62 C 73 58, 71 54, 69 51 Z" />
+        <path d="M 122 26 C 128 25, 130 33, 125 36 C 125 32, 124 28, 122 26 Z" />
+      </g>
+      <g fill="#272E3A">
+        <path d="M 75 30 C 81 24, 90 25, 92 31 C 86 35, 79 36, 75 30 Z" />
+        <path d="M 73 41 C 79 37, 86 40, 86 46 C 81 49, 75 47, 73 41 Z" />
+        <path d="M 95 22 C 102 18, 110 19, 113 25 C 106 28, 99 27, 95 22 Z" />
+        <path d="M 103 29 C 109 25, 116 26, 118 32 C 112 35, 106 34, 103 29 Z" />
+      </g>
+      <path d="M 88 45 C 86 53, 92 61, 96 58 C 97 53, 93 48, 88 45 Z" fill="#1C2129" />
+      <path d="M 95 44 C 94 52, 100 60, 104 56 C 105 51, 101 46, 95 44 Z" fill="#212732" />
+      <path d="M 104 44 C 103 52, 109 59, 113 55 C 114 50, 110 46, 104 44 Z" fill="#181C23" />
+      <path d="M 113 45 C 112 52, 117 59, 121 56 C 122 51, 118 47, 113 45 Z" fill="#1C2129" />
+      <g stroke="#3E4859" stroke-width="1.2" fill="none" stroke-linecap="round">
+        <path d="M 84 19 C 89 15, 95 18, 93 23" />
+        <path d="M 98 16 C 104 13, 109 17, 107 22" />
+        <path d="M 73 29 C 68 33, 69 39, 75 39" />
+        <path d="M 72 42 C 67 45, 69 52, 74 51" />
+        <path d="M 90 30 C 95 27, 101 30, 99 35" stroke-width="1.1" />
+      </g>
+    </g>
+    <!-- Suit Jacket Torso (3/4 Right) -->
+    <g>
+      <path d="M 84 86 C 74 89, 65 94, 63 100 L 70 124 L 68 164 Q 88 169 108 166 L 111 160 L 114 165 Q 124 167 131 163 L 129 124 L 134 99 C 130 93, 122 88, 114 86 Z" fill="url(#suitSideR)" stroke="#141C28" stroke-width="1.2" stroke-linejoin="round" />
+      <!-- White Shirt V & Tie (shifted right) -->
+      <polygon points="97,86 116,86 110,127" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.7" />
+      <polygon points="107,89 111.5,89 111,94 107.5,94" fill="#7F161D" />
+      <polygon points="107.6,94 110.9,94 112.5,118 110,126 106.8,118" fill="url(#tieGrad)" />
+      <!-- Shirt Collar -->
+      <polygon points="96,86 108,91 102,95 94,89" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8" />
+      <polygon points="116,86 110,91 114,94 118,89" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8" />
+      <!-- Lapels -->
+      <path d="M 95 86 L 88 100 L 92 103 L 89 107 L 109 129 L 107 125 L 95 86 Z" fill="#1F2B3D" stroke="#475569" stroke-width="0.8" stroke-linejoin="round" />
+      <path d="M 116 86 L 122 100 L 119 103 L 121 107 L 111 129 L 113 124 L 116 86 Z" fill="#1F2B3D" stroke="#475569" stroke-width="0.8" stroke-linejoin="round" />
+      <!-- Center Front & Buttons -->
+      <line x1="110.5" y1="128" x2="110.5" y2="160" stroke="#141C28" stroke-width="1" />
+      <circle cx="110.5" cy="133" r="1.6" fill="#111827" stroke="#64748B" stroke-width="0.6" />
+      <circle cx="110.5" cy="147" r="1.6" fill="#111827" stroke="#64748B" stroke-width="0.6" />
+      <!-- Foreshortened Breast Pocket + Pocket Square (far side = wearer's left) -->
+      <polygon points="120,107 124.5,104 126.5,107" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.5" />
+      <line x1="119.5" y1="107.5" x2="127" y2="107.5" stroke="#475569" stroke-width="1.2" stroke-linecap="round" />
+      <!-- Near Hip Pocket -->
+      <line x1="78" y1="147" x2="94" y2="148.5" stroke="#475569" stroke-width="1.2" stroke-linecap="round" />
+    </g>
+    <!-- Near Arm (long suit sleeve + cuff + hand overlapping torso) -->
+    <ellipse cx="67.5" cy="155" rx="6.2" ry="5.8" fill="#FADBC2" />
+    <circle cx="71.5" cy="152.5" r="2.7" fill="#ECC3A3" />
+    <path d="M 61.5 148 L 72.5 148 L 72 152 L 62 152 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.7" />
+    <path d="M 81 88 C 70 91, 61 97, 59 106 Q 55 128 60.5 148.5 L 73 148.5 Q 72 128 77 109 C 78 100, 81 93, 81 88 Z" fill="url(#suitSleeveL)" stroke="#141C28" stroke-width="1.15" stroke-linejoin="round" />
+    <text x="100" y="258" text-anchor="middle" class="deg">45&#176;</text>
+    <text x="100" y="270" text-anchor="middle" class="vname">Front 3/4 Right</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- 90 DEG - RIGHT PROFILE (wearer's right side; NO breast pocket)        -->
+  <!-- ===================================================================== -->
+  <g id="view-090" transform="translate(523, 66)">
+    <ellipse cx="100" cy="236" rx="44" ry="8" fill="url(#shadowGrad)" />
+    <!-- Far Shoe Silhouette -->
+    <path d="M 83 232.5 L 122 232.5 L 122 234.5 L 83 234.5 Z" fill="#100E0E" opacity="0.55" />
+    <!-- Near Dress Shoe (side profile with stacked heel) -->
+    <g>
+      <path d="M 81 232 L 94 232 L 94 235 L 81 235 Z" fill="#100E0E" />
+      <path d="M 94 232.5 L 122 232.5 L 122 234.8 Q 108 235.5 94 234 Z" fill="#100E0E" />
+      <path d="M 81.5 232 C 81 226, 83 222.5, 88 222.5 L 97 222.5 C 103 222.5, 108 226, 117 227.5 C 121 228.2, 123 229.8, 122 232.5 Z" fill="url(#shoeLeather)" stroke="#121010" stroke-width="0.7" />
+      <path d="M 103 227.5 Q 112 228 119 230" fill="none" stroke="#473E3B" stroke-width="0.8" stroke-linecap="round" />
+      <line x1="101" y1="224.2" x2="105" y2="225.4" stroke="#0C0A0A" stroke-width="0.9" stroke-linecap="round" />
+      <line x1="104.5" y1="225.4" x2="108.5" y2="226.4" stroke="#0C0A0A" stroke-width="0.9" stroke-linecap="round" />
+    </g>
+    <!-- Suit Trousers (side profile) -->
+    <path d="M 83 158 L 114 158 L 112 224 Q 97 226 84 224 Z" fill="url(#trouserGrad)" stroke="#141C28" stroke-width="1.1" stroke-linejoin="round" />
+    <path d="M 97 166 L 97 223" stroke="#141C28" stroke-width="0.9" opacity="0.6" />
+    <!-- Neck, Head, Ear, Beard, Curly Hair (verbatim) -->
+    <path d="M 91 68 C 90.5 75, 90 82, 89.5 89 L 106.5 89 C 105.5 81, 105.5 74, 106 68 Z" fill="#FADBC2" />
+    <path d="M 96 71 C 100 75.5, 104 75.5, 106.5 70 C 104 73.5, 99.5 73.5, 96 71 Z" fill="#D89E78" opacity="0.45" />
+    <path d="M 84 55 C 84 37, 94 31, 105 32 C 115 33, 120 42, 120 53 C 120 62, 119 69, 113 74 C 108 77.5, 98 77.5, 91 72 C 86 68, 84 61, 84 55 Z" fill="#FADBC2" />
+    <path d="M 93.5 53 C 90.5 53.5, 89.5 60, 92.5 63 C 94.5 63.5, 96 61, 95.8 58 Z" fill="#F0C7A6" stroke="#DBA47E" stroke-width="0.8" />
+    <path d="M 95.5 55 C 96 63, 101 70, 111 72.5 C 116 73.5, 119 71.5, 119.5 69 C 118.5 73.5, 115 78.5, 109.5 79.5 C 102.5 79.5, 96 75.5, 93 68 C 92 64.5, 93 60, 95.5 55 Z" fill="url(#beardGrad)" />
+    <path d="M 94.5 49 L 97.5 57 L 95 57 Z" fill="#1B1E24" />
+    <g>
+      <path d="M 94 52 C 91 45, 92 38, 97 34 L 99 45 C 97 50, 95 54, 94 52 Z" fill="#16181D" />
+      <path d="M 73 59 C 68 53, 66 43, 70 35 C 67 27, 73 19, 81 15 C 89 10, 99 10, 107 13 C 114 13, 121 18, 124 25 C 127 32, 126 42, 121 48 C 118 45, 114 43, 109 43 C 104 43, 99 47, 94 49 C 89 51, 88 58, 86 64 C 84 70, 77 67, 73 59 Z" fill="url(#curlyHairGrad)" />
+      <g fill="#1B2028">
+        <path d="M 76 22 C 77 14, 86 12, 91 18 C 85 19, 80 21, 76 22 Z" />
+        <path d="M 90 14 C 95 8, 105 9, 108 15 C 102 16, 95 16, 90 14 Z" />
+        <path d="M 107 15 C 113 11, 122 15, 122 22 C 117 22, 111 19, 107 15 Z" />
+        <path d="M 69 31 C 63 32, 62 41, 69 44 C 68 39, 68 35, 69 31 Z" />
+        <path d="M 68 45 C 63 48, 65 58, 72 58 C 70 53, 69 49, 68 45 Z" />
+        <path d="M 73 58 C 70 63, 75 70, 82 67 C 79 64, 75 61, 73 58 Z" />
+      </g>
+      <g fill="#272E3A">
+        <path d="M 75 33 C 81 27, 90 27, 93 34 C 87 38, 80 39, 75 33 Z" />
+        <path d="M 74 46 C 80 42, 87 45, 87 52 C 81 55, 76 52, 74 46 Z" />
+        <path d="M 96 22 C 103 18, 111 20, 114 27 C 107 30, 100 29, 96 22 Z" />
+        <path d="M 107 31 C 113 27, 120 29, 122 36 C 116 39, 110 38, 107 31 Z" />
+      </g>
+      <path d="M 111 42 C 114 49, 121 53, 124 47 C 125 42, 119 39, 111 42 Z" fill="#1C2129" />
+      <g stroke="#3E4859" stroke-width="1.2" fill="none" stroke-linecap="round">
+        <path d="M 80 22 C 85 18, 91 21, 89 26" />
+        <path d="M 95 16 C 101 13, 107 17, 105 22" />
+        <path d="M 72 34 C 67 37, 68 44, 74 44" />
+        <path d="M 73 48 C 69 52, 71 59, 77 57" />
+        <path d="M 88 34 C 93 31, 99 34, 97 39" stroke-width="1.1" />
+      </g>
+    </g>
+    <!-- Suit Jacket Body (Right Profile) -->
+    <g>
+      <path d="M 85 87 C 81 94, 79 102, 79 114 L 78 164 Q 98 168 118 164 L 117 112 C 117 98, 115 91, 109 86 Z" fill="url(#suitSideR)" stroke="#141C28" stroke-width="1.2" stroke-linejoin="round" />
+      <!-- Shirt Collar & Tie Sliver on Front Edge -->
+      <path d="M 106 85 L 113 89 L 112 95 L 105 90 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.7" />
+      <path d="M 113 91 L 116.5 94 L 117.5 118 L 114.5 123 L 113 98 Z" fill="url(#tieGrad)" />
+      <!-- Side Lapel Edge -->
+      <path d="M 107 87 L 113 102 L 116 126 L 110 120 L 104 94 Z" fill="#1F2B3D" stroke="#475569" stroke-width="0.8" />
+      <!-- Hip Pocket Flap -->
+      <line x1="99" y1="147" x2="112" y2="147.5" stroke="#475569" stroke-width="1.2" stroke-linecap="round" />
+      <!-- Jacket Collar Rim -->
+      <path d="M 86 87 C 89 83, 106 83, 110 87 L 109 90 C 102 90.5, 92 90.5, 86 89.5 Z" fill="#1F2B3D" stroke="#475569" stroke-width="0.8" />
+    </g>
+    <!-- Near Arm (long suit sleeve + cuff + hand) -->
+    <ellipse cx="99.5" cy="155" rx="6" ry="5.8" fill="#FADBC2" />
+    <circle cx="102.5" cy="152.5" r="2.6" fill="#ECC3A3" />
+    <path d="M 92.5 148 L 103.5 148 L 103 152 L 93 152 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.7" />
+    <path d="M 95 88 C 87 91, 84 98, 84 108 L 91.5 148.5 L 104.5 148.5 L 103 106 C 103 96, 101 90, 95 88 Z" fill="url(#suitSleeveL)" stroke="#141C28" stroke-width="1.15" stroke-linejoin="round" />
+    <text x="100" y="258" text-anchor="middle" class="deg">90&#176;</text>
+    <text x="100" y="270" text-anchor="middle" class="vname">Right Profile (No Pocket)</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- 135 DEG - REAR THREE-QUARTER RIGHT (true rear suit + vent)            -->
+  <!-- ===================================================================== -->
+  <g id="view-135" transform="translate(743, 66)">
+    <ellipse cx="100" cy="236" rx="58" ry="8.5" fill="url(#shadowGrad)" />
+    <!-- Far Dress Shoe (rear heel) -->
+    <g>
+      <path d="M 108 232.5 Q 119 235 130 232.5 L 130 234.5 Q 119 236.5 108 234.5 Z" fill="#100E0E" />
+      <path d="M 108.5 232.5 C 108.5 226, 112 222.5, 119 222.5 C 125.5 222.5, 129.5 225.5, 129.5 232.5 Z" fill="#1A1615" stroke="#100E0E" stroke-width="0.7" />
+    </g>
+    <!-- Far Leg -->
+    <path d="M 106 158 L 128 158 L 128 223 Q 118 225 109 223 L 105 175 Z" fill="#1A2433" stroke="#121924" stroke-width="1.1" />
+    <!-- Far Arm (left side, long sleeve) -->
+    <path d="M 75 94 Q 60 120 60 148 L 70 148 Q 70 126 78 112 Z" fill="#1A2433" stroke="#121924" stroke-width="1.1" />
+    <path d="M 60.5 148 L 69.5 148 L 69 151.5 L 61 151.5 Z" fill="#E2E8F0" stroke="#94A3B8" stroke-width="0.6" />
+    <ellipse cx="64.5" cy="154" rx="5.5" ry="5.5" fill="#ECC3A3" />
+    <!-- Near Dress Shoe (rear heel dominant) -->
+    <g>
+      <path d="M 70 232.5 Q 84 235.5 98 232.5 L 98 235 Q 84 237.5 70 235 Z" fill="#100E0E" />
+      <path d="M 71 232.5 C 71 225.5, 75 222, 84 222 C 92.5 222, 97 225.5, 97.5 232.5 Q 84 234.5 71 232.5 Z" fill="url(#shoeLeather)" stroke="#121010" stroke-width="0.7" />
+      <line x1="81" y1="223.5" x2="81" y2="232" stroke="#3A312E" stroke-width="0.8" />
+    </g>
+    <!-- Near Leg -->
+    <path d="M 71 158 L 104 158 L 96 224 Q 83 226 71 224 Z" fill="url(#trouserGrad)" stroke="#141C28" stroke-width="1.1" stroke-linejoin="round" />
+    <!-- Back Neck, Cheek Sliver, Ear, Back Curly Hair (verbatim) -->
+    <path d="M 91 66 L 90 89 C 97 90, 105 90, 111 89 L 109.5 66 Z" fill="#FADBC2" />
+    <path d="M 91 67 Q 100 72 109.5 67 L 109.5 72 Q 100 76 91 72 Z" fill="#D89E78" opacity="0.4" />
+    <path d="M 111 45 C 117 47, 120 53, 120 60 C 120 66, 117 72, 112 74 L 109 68 Z" fill="#FADBC2" />
+    <path d="M 112.5 61 C 113 67, 116 70, 119 69 C 118 73, 114.5 75.5, 111 75.5 Z" fill="#181C23" />
+    <path d="M 107.5 53 C 109.5 53.5, 110.5 60, 108 63 C 106.5 63.2, 106 61, 106 58.5 Z" fill="#F0C7A6" stroke="#DBA47E" stroke-width="0.8" />
+    <g>
+      <path d="M 73 56 C 67 50, 66 40, 70 33 C 68 25, 74 18, 81 15 C 88 10, 97 10, 105 13 C 113 11, 121 16, 124 23 C 128 29, 128 38, 124 45 C 122 50, 118 52, 113 54 C 111 61, 106 68, 99 70 C 91 71, 82 69, 77 64 C 74 61, 74 58, 73 56 Z" fill="url(#curlyHairGrad)" />
+      <g fill="#1B2028">
+        <path d="M 76 22 C 77 14, 86 12, 91 18 C 85 19, 80 21, 76 22 Z" />
+        <path d="M 90 14 C 95 8, 105 9, 108 15 C 102 16, 95 16, 90 14 Z" />
+        <path d="M 107 15 C 114 11, 122 15, 122 22 C 117 22, 111 19, 107 15 Z" />
+        <path d="M 69 32 C 63 34, 63 44, 70 46 C 69 41, 68 36, 69 32 Z" />
+        <path d="M 70 47 C 65 52, 68 62, 76 62 C 73 57, 71 52, 70 47 Z" />
+        <path d="M 76 61 C 74 67, 81 73, 88 70 C 83 67, 79 64, 76 61 Z" />
+        <path d="M 91 66 C 95 72, 104 72, 108 66 C 102 66, 96 66, 91 66 Z" />
+      </g>
+      <g fill="#272E3A">
+        <path d="M 76 30 C 83 24, 92 25, 95 31 C 88 35, 81 36, 76 30 Z" />
+        <path d="M 95 23 C 102 19, 111 21, 114 27 C 107 30, 100 29, 95 23 Z" />
+        <path d="M 75 44 C 82 39, 91 41, 93 48 C 86 52, 79 50, 75 44 Z" />
+        <path d="M 95 38 C 103 34, 111 37, 112 44 C 105 47, 98 46, 95 38 Z" />
+        <path d="M 80 56 C 87 52, 96 54, 98 61 C 91 64, 83 62, 80 56 Z" />
+        <path d="M 101 52 C 107 49, 114 52, 114 58 C 108 61, 103 59, 101 52 Z" />
+      </g>
+      <g stroke="#3E4859" stroke-width="1.2" fill="none" stroke-linecap="round">
+        <path d="M 81 23 C 86 19, 92 22, 90 27" />
+        <path d="M 96 17 C 102 14, 108 18, 106 23" />
+        <path d="M 73 34 C 68 38, 70 44, 76 44" />
+        <path d="M 75 49 C 71 53, 74 60, 80 58" />
+        <path d="M 89 35 C 94 32, 101 35, 99 40" stroke-width="1.1" />
+        <path d="M 92 49 C 98 46, 104 49, 102 54" stroke-width="1.1" />
+      </g>
+    </g>
+    <!-- Rear Suit Jacket (center seam + back vent, NO lapels/buttons/pocket) -->
+    <g>
+      <path d="M 84 86 C 74 89, 65 94, 63 100 L 70 124 L 68 164 Q 98 169 131 164 L 129 124 L 135 100 C 131 94, 122 89, 114 86 Z" fill="url(#suitBack)" stroke="#141C28" stroke-width="1.2" stroke-linejoin="round" />
+      <path d="M 95 90 L 94 166" stroke="#141C28" stroke-width="1.1" />
+      <path d="M 94 146 L 94 166" stroke="#475569" stroke-width="0.9" />
+      <path d="M 78 102 Q 76 130 75 162" fill="none" stroke="#1B2534" stroke-width="0.9" />
+      <path d="M 113 102 Q 116 130 117 162" fill="none" stroke="#1B2534" stroke-width="0.9" />
+      <!-- Back Shirt Collar Peak & Jacket Collar -->
+      <path d="M 89 85 C 92 82.5, 108 82.5, 111 85 L 110 87.5 C 104 86.5, 96 86.5, 90 87.5 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.6" />
+      <path d="M 88 87 C 89 84.5, 111 84.5, 112 87 L 111 90.5 C 104 89.8, 96 89.8, 89 90.5 Z" fill="#1F2B3D" stroke="#475569" stroke-width="0.8" />
+    </g>
+    <!-- Near Arm (viewer-right side overlapping rear edge) -->
+    <ellipse cx="131.5" cy="155" rx="6.2" ry="5.8" fill="#FADBC2" />
+    <path d="M 126.5 148 L 137.5 148 L 137 152 L 127 152 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.7" />
+    <path d="M 118 88 C 129 91, 138 97, 140 106 Q 144 128 138.5 148.5 L 126 148.5 Q 127 128 122 109 C 121 100, 118 93, 118 88 Z" fill="url(#suitSleeveR)" stroke="#141C28" stroke-width="1.15" stroke-linejoin="round" />
+    <text x="100" y="258" text-anchor="middle" class="deg">135&#176;</text>
+    <text x="100" y="270" text-anchor="middle" class="vname">Rear 3/4 Right</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- 180 DEG - BACK (true rear suit construction)                          -->
+  <!-- ===================================================================== -->
+  <g id="view-180" transform="translate(83, 358)">
+    <ellipse cx="100" cy="236" rx="66" ry="9" fill="url(#shadowGrad)" />
+    <!-- Rear Dress Shoes -->
+    <g>
+      <g>
+        <path d="M 67 232.5 Q 78 235.5 89 232.5 L 89 235 Q 78 237.5 67 235 Z" fill="#100E0E" />
+        <path d="M 68 232.5 C 68 226, 71.5 222.5, 78 222.5 C 84.5 222.5, 88 226, 88 232.5 Q 78 234.5 68 232.5 Z" fill="url(#shoeLeather)" stroke="#121010" stroke-width="0.7" />
+        <line x1="78" y1="223.5" x2="78" y2="232" stroke="#3A312E" stroke-width="0.8" />
+      </g>
+      <g>
+        <path d="M 111 232.5 Q 122 235.5 133 232.5 L 133 235 Q 122 237.5 111 235 Z" fill="#100E0E" />
+        <path d="M 112 232.5 C 112 226, 115.5 222.5, 122 222.5 C 128.5 222.5, 132 226, 132 232.5 Q 122 234.5 112 232.5 Z" fill="url(#shoeLeather)" stroke="#121010" stroke-width="0.7" />
+        <line x1="122" y1="223.5" x2="122" y2="232" stroke="#3A312E" stroke-width="0.8" />
+      </g>
+    </g>
+    <!-- Rear Trousers -->
+    <g>
+      <path d="M 70 158 L 130 158 L 132 224 Q 122 226 111 224 L 103 175 L 97 175 L 89 224 Q 78 226 68 224 Z" fill="url(#trouserGrad)" stroke="#141C28" stroke-width="1.1" stroke-linejoin="round" />
+      <path d="M 80 168 L 78 223" stroke="#3F5069" stroke-width="0.8" opacity="0.45" />
+      <path d="M 120 168 L 122 223" stroke="#3F5069" stroke-width="0.8" opacity="0.45" />
+    </g>
+    <!-- Hands -->
+    <g>
+      <ellipse cx="52" cy="155" rx="6.2" ry="5.8" fill="#FADBC2" />
+      <ellipse cx="148" cy="155" rx="6.2" ry="5.8" fill="#FADBC2" />
+    </g>
+    <!-- Back Neck, Ears, Full Rear Curly Hair (verbatim) -->
+    <path d="M 92 66 C 91.5 74, 91 81, 90 89 L 110 89 C 109 81, 108.5 74, 108 66 Z" fill="#FADBC2" />
+    <path d="M 92 66 Q 100 71 108 66 L 108 71 Q 100 75 92 71 Z" fill="#D89E78" opacity="0.4" />
+    <path d="M 79.5 54 C 77 55, 76.5 60, 79 63 C 80 63.5, 80.5 62, 80.5 60 Z" fill="#F0C7A6" stroke="#DBA47E" stroke-width="0.8" />
+    <path d="M 120.5 54 C 123 55, 123.5 60, 121 63 C 120 63.5, 119.5 62, 119.5 60 Z" fill="#F0C7A6" stroke="#DBA47E" stroke-width="0.8" />
+    <g>
+      <path d="M 72 52 C 67 47, 66 38, 70 32 C 68 26, 73 20, 79 17 C 84 13, 91 12, 97 14 C 100 11, 106 11, 110 14 C 116 13, 123 17, 127 22 C 133 26, 134 35, 130 42 C 134 48, 131 56, 127 61 C 123 66, 117 69, 111 70 C 105 71.5, 95 71.5, 89 70 C 83 69, 77 66, 73 61 C 69 56, 68 49, 72 52 Z" fill="url(#curlyHairGrad)" />
+      <g fill="#1B2028">
+        <path d="M 83 18 C 84 12, 92 11, 95 16 C 91 17, 86 19, 83 18 Z" />
+        <path d="M 94 14 C 98 8, 106 9, 108 15 C 103 16, 98 16, 94 14 Z" />
+        <path d="M 107 14 C 112 9, 120 12, 120 18 C 116 19, 111 17, 107 14 Z" />
+        <path d="M 74 24 C 67 22, 65 31, 71 34 C 71 30, 72 26, 74 24 Z" />
+        <path d="M 68 35 C 62 37, 63 47, 70 48 C 69 43, 68 39, 68 35 Z" />
+        <path d="M 69 49 C 64 52, 67 61, 74 61 C 72 56, 70 52, 69 49 Z" />
+        <path d="M 126 24 C 133 22, 135 31, 129 34 C 129 30, 128 26, 126 24 Z" />
+        <path d="M 132 35 C 138 37, 137 47, 130 48 C 131 43, 132 39, 132 35 Z" />
+        <path d="M 131 49 C 136 52, 133 61, 126 61 C 128 56, 130 52, 131 49 Z" />
+        <path d="M 85 65 C 90 72, 99 72, 102 66 C 96 66, 90 66, 85 65 Z" />
+        <path d="M 98 66 C 101 72, 110 72, 115 65 C 110 66, 104 66, 98 66 Z" />
+      </g>
+      <g fill="#272E3A">
+        <path d="M 76 28 C 82 22, 91 22, 93 28 C 88 32, 80 34, 76 28 Z" />
+        <path d="M 124 28 C 118 22, 109 22, 107 28 C 112 32, 120 34, 124 28 Z" />
+        <path d="M 91 20 C 97 16, 105 16, 109 22 C 103 25, 96 25, 91 20 Z" />
+        <path d="M 76 42 C 83 37, 92 40, 93 47 C 86 50, 79 48, 76 42 Z" />
+        <path d="M 124 42 C 117 37, 108 40, 107 47 C 114 50, 121 48, 124 42 Z" />
+        <path d="M 93 36 C 99 32, 107 34, 108 42 C 102 45, 95 43, 93 36 Z" />
+        <path d="M 81 55 C 88 51, 96 53, 98 60 C 91 63, 84 61, 81 55 Z" />
+        <path d="M 119 55 C 112 51, 104 53, 102 60 C 109 63, 116 61, 119 55 Z" />
+      </g>
+      <g stroke="#3E4859" stroke-width="1.2" fill="none" stroke-linecap="round">
+        <path d="M 85 18 C 90 14, 96 17, 94 22" />
+        <path d="M 98 15 C 104 12, 109 16, 107 21" />
+        <path d="M 110 17 C 116 15, 119 20, 117 24" />
+        <path d="M 82 33 C 87 30, 93 33, 91 38" stroke-width="1.1" />
+        <path d="M 107 33 C 112 30, 118 33, 116 38" stroke-width="1.1" />
+        <path d="M 94 47 C 99 44, 105 47, 103 53" stroke-width="1.1" />
+      </g>
+    </g>
+    <!-- Back Suit Jacket + Long Sleeves -->
+    <g>
+      <path d="M 76 88 C 66 91, 58 95, 55 103 Q 45 128 47 148 L 59 149 Q 60 130 69 116 Z" fill="url(#suitSleeveL)" stroke="#141C28" stroke-width="1.1" stroke-linejoin="round" />
+      <path d="M 47.5 148 L 58.5 149 L 58 152.5 L 48 151.5 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.7" />
+      <path d="M 124 88 C 134 91, 142 95, 145 103 Q 155 128 153 148 L 141 149 Q 140 130 131 116 Z" fill="url(#suitSleeveR)" stroke="#141C28" stroke-width="1.1" stroke-linejoin="round" />
+      <path d="M 152.5 148 L 141.5 149 L 142 152.5 L 152 151.5 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.7" />
+      <path d="M 86 86 C 77 88, 66 92, 62 98 L 69 124 L 66 164 Q 100 169 134 164 L 131 124 L 138 98 C 134 92, 123 88, 114 86 Z" fill="url(#suitBack)" stroke="#141C28" stroke-width="1.2" stroke-linejoin="round" />
+      <!-- Center Back Seam + Tailored Vent -->
+      <line x1="100" y1="90" x2="100" y2="166" stroke="#141C28" stroke-width="1.1" />
+      <line x1="100" y1="146" x2="100" y2="166" stroke="#475569" stroke-width="0.9" />
+      <path d="M 80 100 Q 77 130 76 163" fill="none" stroke="#1B2534" stroke-width="0.9" />
+      <path d="M 120 100 Q 123 130 124 163" fill="none" stroke="#1B2534" stroke-width="0.9" />
+      <!-- Back Shirt Collar Peak & Jacket Collar -->
+      <path d="M 89 85 C 92 82.5, 108 82.5, 111 85 L 110 87.5 C 104 86.5, 96 86.5, 90 87.5 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.6" />
+      <path d="M 88 87 C 89 84.5, 111 84.5, 112 87 L 111 90.5 C 104 89.8, 96 89.8, 89 90.5 Z" fill="#1F2B3D" stroke="#475569" stroke-width="0.8" />
+    </g>
+    <text x="100" y="258" text-anchor="middle" class="deg">180&#176;</text>
+    <text x="100" y="270" text-anchor="middle" class="vname">Back</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- 225 DEG - REAR THREE-QUARTER LEFT (mirrored 135 deg)                  -->
+  <!-- ===================================================================== -->
+  <g id="view-225" transform="translate(303, 358)">
+    <g transform="translate(200, 0) scale(-1, 1)">
+      <ellipse cx="100" cy="236" rx="58" ry="8.5" fill="url(#shadowGrad)" />
+      <g>
+        <path d="M 108 232.5 Q 119 235 130 232.5 L 130 234.5 Q 119 236.5 108 234.5 Z" fill="#100E0E" />
+        <path d="M 108.5 232.5 C 108.5 226, 112 222.5, 119 222.5 C 125.5 222.5, 129.5 225.5, 129.5 232.5 Z" fill="#1A1615" stroke="#100E0E" stroke-width="0.7" />
+      </g>
+      <path d="M 106 158 L 128 158 L 128 223 Q 118 225 109 223 L 105 175 Z" fill="#1A2433" stroke="#121924" stroke-width="1.1" />
+      <path d="M 75 94 Q 60 120 60 148 L 70 148 Q 70 126 78 112 Z" fill="#1A2433" stroke="#121924" stroke-width="1.1" />
+      <path d="M 60.5 148 L 69.5 148 L 69 151.5 L 61 151.5 Z" fill="#E2E8F0" stroke="#94A3B8" stroke-width="0.6" />
+      <ellipse cx="64.5" cy="154" rx="5.5" ry="5.5" fill="#ECC3A3" />
+      <g>
+        <path d="M 70 232.5 Q 84 235.5 98 232.5 L 98 235 Q 84 237.5 70 235 Z" fill="#100E0E" />
+        <path d="M 71 232.5 C 71 225.5, 75 222, 84 222 C 92.5 222, 97 225.5, 97.5 232.5 Q 84 234.5 71 232.5 Z" fill="url(#shoeLeather)" stroke="#121010" stroke-width="0.7" />
+        <line x1="81" y1="223.5" x2="81" y2="232" stroke="#3A312E" stroke-width="0.8" />
+      </g>
+      <path d="M 71 158 L 104 158 L 96 224 Q 83 226 71 224 Z" fill="url(#trouserGrad)" stroke="#141C28" stroke-width="1.1" stroke-linejoin="round" />
+      <path d="M 91 66 L 90 89 C 97 90, 105 90, 111 89 L 109.5 66 Z" fill="#FADBC2" />
+      <path d="M 91 67 Q 100 72 109.5 67 L 109.5 72 Q 100 76 91 72 Z" fill="#D89E78" opacity="0.4" />
+      <path d="M 111 45 C 117 47, 120 53, 120 60 C 120 66, 117 72, 112 74 L 109 68 Z" fill="#FADBC2" />
+      <path d="M 112.5 61 C 113 67, 116 70, 119 69 C 118 73, 114.5 75.5, 111 75.5 Z" fill="#181C23" />
+      <path d="M 107.5 53 C 109.5 53.5, 110.5 60, 108 63 C 106.5 63.2, 106 61, 106 58.5 Z" fill="#F0C7A6" stroke="#DBA47E" stroke-width="0.8" />
+      <g>
+        <path d="M 73 56 C 67 50, 66 40, 70 33 C 68 25, 74 18, 81 15 C 88 10, 97 10, 105 13 C 113 11, 121 16, 124 23 C 128 29, 128 38, 124 45 C 122 50, 118 52, 113 54 C 111 61, 106 68, 99 70 C 91 71, 82 69, 77 64 C 74 61, 74 58, 73 56 Z" fill="url(#curlyHairGrad)" />
+        <g fill="#1B2028">
+          <path d="M 76 22 C 77 14, 86 12, 91 18 C 85 19, 80 21, 76 22 Z" />
+          <path d="M 90 14 C 95 8, 105 9, 108 15 C 102 16, 95 16, 90 14 Z" />
+          <path d="M 107 15 C 114 11, 122 15, 122 22 C 117 22, 111 19, 107 15 Z" />
+          <path d="M 69 32 C 63 34, 63 44, 70 46 C 69 41, 68 36, 69 32 Z" />
+          <path d="M 70 47 C 65 52, 68 62, 76 62 C 73 57, 71 52, 70 47 Z" />
+          <path d="M 76 61 C 74 67, 81 73, 88 70 C 83 67, 79 64, 76 61 Z" />
+          <path d="M 91 66 C 95 72, 104 72, 108 66 C 102 66, 96 66, 91 66 Z" />
+        </g>
+        <g fill="#272E3A">
+          <path d="M 76 30 C 83 24, 92 25, 95 31 C 88 35, 81 36, 76 30 Z" />
+          <path d="M 95 23 C 102 19, 111 21, 114 27 C 107 30, 100 29, 95 23 Z" />
+          <path d="M 75 44 C 82 39, 91 41, 93 48 C 86 52, 79 50, 75 44 Z" />
+          <path d="M 95 38 C 103 34, 111 37, 112 44 C 105 47, 98 46, 95 38 Z" />
+          <path d="M 80 56 C 87 52, 96 54, 98 61 C 91 64, 83 62, 80 56 Z" />
+          <path d="M 101 52 C 107 49, 114 52, 114 58 C 108 61, 103 59, 101 52 Z" />
+        </g>
+        <g stroke="#3E4859" stroke-width="1.2" fill="none" stroke-linecap="round">
+          <path d="M 81 23 C 86 19, 92 22, 90 27" />
+          <path d="M 96 17 C 102 14, 108 18, 106 23" />
+          <path d="M 73 34 C 68 38, 70 44, 76 44" />
+          <path d="M 75 49 C 71 53, 74 60, 80 58" />
+        </g>
+      </g>
+      <g>
+        <path d="M 84 86 C 74 89, 65 94, 63 100 L 70 124 L 68 164 Q 98 169 131 164 L 129 124 L 135 100 C 131 94, 122 89, 114 86 Z" fill="url(#suitBack)" stroke="#141C28" stroke-width="1.2" stroke-linejoin="round" />
+        <path d="M 95 90 L 94 166" stroke="#141C28" stroke-width="1.1" />
+        <path d="M 94 146 L 94 166" stroke="#475569" stroke-width="0.9" />
+        <path d="M 78 102 Q 76 130 75 162" fill="none" stroke="#1B2534" stroke-width="0.9" />
+        <path d="M 113 102 Q 116 130 117 162" fill="none" stroke="#1B2534" stroke-width="0.9" />
+        <path d="M 89 85 C 92 82.5, 108 82.5, 111 85 L 110 87.5 C 104 86.5, 96 86.5, 90 87.5 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.6" />
+        <path d="M 88 87 C 89 84.5, 111 84.5, 112 87 L 111 90.5 C 104 89.8, 96 89.8, 89 90.5 Z" fill="#1F2B3D" stroke="#475569" stroke-width="0.8" />
+      </g>
+      <ellipse cx="131.5" cy="155" rx="6.2" ry="5.8" fill="#FADBC2" />
+      <path d="M 126.5 148 L 137.5 148 L 137 152 L 127 152 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.7" />
+      <path d="M 118 88 C 129 91, 138 97, 140 106 Q 144 128 138.5 148.5 L 126 148.5 Q 127 128 122 109 C 121 100, 118 93, 118 88 Z" fill="url(#suitSleeveR)" stroke="#141C28" stroke-width="1.15" stroke-linejoin="round" />
+    </g>
+    <text x="100" y="258" text-anchor="middle" class="deg">225&#176;</text>
+    <text x="100" y="270" text-anchor="middle" class="vname">Rear 3/4 Left</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- 270 DEG - LEFT PROFILE (wearer's left side; breast pocket visible!)   -->
+  <!-- ===================================================================== -->
+  <g id="view-270" transform="translate(523, 358)">
+    <g transform="translate(200, 0) scale(-1, 1)">
+      <ellipse cx="100" cy="236" rx="44" ry="8" fill="url(#shadowGrad)" />
+      <path d="M 83 232.5 L 122 232.5 L 122 234.5 L 83 234.5 Z" fill="#100E0E" opacity="0.55" />
+      <g>
+        <path d="M 81 232 L 94 232 L 94 235 L 81 235 Z" fill="#100E0E" />
+        <path d="M 94 232.5 L 122 232.5 L 122 234.8 Q 108 235.5 94 234 Z" fill="#100E0E" />
+        <path d="M 81.5 232 C 81 226, 83 222.5, 88 222.5 L 97 222.5 C 103 222.5, 108 226, 117 227.5 C 121 228.2, 123 229.8, 122 232.5 Z" fill="url(#shoeLeather)" stroke="#121010" stroke-width="0.7" />
+        <path d="M 103 227.5 Q 112 228 119 230" fill="none" stroke="#473E3B" stroke-width="0.8" stroke-linecap="round" />
+        <line x1="101" y1="224.2" x2="105" y2="225.4" stroke="#0C0A0A" stroke-width="0.9" stroke-linecap="round" />
+        <line x1="104.5" y1="225.4" x2="108.5" y2="226.4" stroke="#0C0A0A" stroke-width="0.9" stroke-linecap="round" />
+      </g>
+      <path d="M 83 158 L 114 158 L 112 224 Q 97 226 84 224 Z" fill="url(#trouserGrad)" stroke="#141C28" stroke-width="1.1" stroke-linejoin="round" />
+      <path d="M 97 166 L 97 223" stroke="#141C28" stroke-width="0.9" opacity="0.6" />
+      <path d="M 91 68 C 90.5 75, 90 82, 89.5 89 L 106.5 89 C 105.5 81, 105.5 74, 106 68 Z" fill="#FADBC2" />
+      <path d="M 96 71 C 100 75.5, 104 75.5, 106.5 70 C 104 73.5, 99.5 73.5, 96 71 Z" fill="#D89E78" opacity="0.45" />
+      <path d="M 84 55 C 84 37, 94 31, 105 32 C 115 33, 120 42, 120 53 C 120 62, 119 69, 113 74 C 108 77.5, 98 77.5, 91 72 C 86 68, 84 61, 84 55 Z" fill="#FADBC2" />
+      <path d="M 93.5 53 C 90.5 53.5, 89.5 60, 92.5 63 C 94.5 63.5, 96 61, 95.8 58 Z" fill="#F0C7A6" stroke="#DBA47E" stroke-width="0.8" />
+      <path d="M 95.5 55 C 96 63, 101 70, 111 72.5 C 116 73.5, 119 71.5, 119.5 69 C 118.5 73.5, 115 78.5, 109.5 79.5 C 102.5 79.5, 96 75.5, 93 68 C 92 64.5, 93 60, 95.5 55 Z" fill="url(#beardGrad)" />
+      <path d="M 94.5 49 L 97.5 57 L 95 57 Z" fill="#1B1E24" />
+      <g>
+        <path d="M 94 52 C 91 45, 92 38, 97 34 L 99 45 C 97 50, 95 54, 94 52 Z" fill="#16181D" />
+        <path d="M 73 59 C 68 53, 66 43, 70 35 C 67 27, 73 19, 81 15 C 89 10, 99 10, 107 13 C 114 13, 121 18, 124 25 C 127 32, 126 42, 121 48 C 118 45, 114 43, 109 43 C 104 43, 99 47, 94 49 C 89 51, 88 58, 86 64 C 84 70, 77 67, 73 59 Z" fill="url(#curlyHairGrad)" />
+        <g fill="#1B2028">
+          <path d="M 76 22 C 77 14, 86 12, 91 18 C 85 19, 80 21, 76 22 Z" />
+          <path d="M 90 14 C 95 8, 105 9, 108 15 C 102 16, 95 16, 90 14 Z" />
+          <path d="M 107 15 C 113 11, 122 15, 122 22 C 117 22, 111 19, 107 15 Z" />
+          <path d="M 69 31 C 63 32, 62 41, 69 44 C 68 39, 68 35, 69 31 Z" />
+          <path d="M 68 45 C 63 48, 65 58, 72 58 C 70 53, 69 49, 68 45 Z" />
+          <path d="M 73 58 C 70 63, 75 70, 82 67 C 79 64, 75 61, 73 58 Z" />
+        </g>
+        <g fill="#272E3A">
+          <path d="M 75 33 C 81 27, 90 27, 93 34 C 87 38, 80 39, 75 33 Z" />
+          <path d="M 74 46 C 80 42, 87 45, 87 52 C 81 55, 76 52, 74 46 Z" />
+          <path d="M 96 22 C 103 18, 111 20, 114 27 C 107 30, 100 29, 96 22 Z" />
+          <path d="M 107 31 C 113 27, 120 29, 122 36 C 116 39, 110 38, 107 31 Z" />
+        </g>
+        <path d="M 111 42 C 114 49, 121 53, 124 47 C 125 42, 119 39, 111 42 Z" fill="#1C2129" />
+        <g stroke="#3E4859" stroke-width="1.2" fill="none" stroke-linecap="round">
+          <path d="M 80 22 C 85 18, 91 21, 89 26" />
+          <path d="M 95 16 C 101 13, 107 17, 105 22" />
+          <path d="M 72 34 C 67 37, 68 44, 74 44" />
+          <path d="M 73 48 C 69 52, 71 59, 77 57" />
+        </g>
+      </g>
+      <g>
+        <path d="M 85 87 C 81 94, 79 102, 79 114 L 78 164 Q 98 168 118 164 L 117 112 C 117 98, 115 91, 109 86 Z" fill="url(#suitSideL)" stroke="#141C28" stroke-width="1.2" stroke-linejoin="round" />
+        <path d="M 106 85 L 113 89 L 112 95 L 105 90 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.7" />
+        <path d="M 113 91 L 116.5 94 L 117.5 118 L 114.5 123 L 113 98 Z" fill="url(#tieGrad)" />
+        <path d="M 107 87 L 113 102 L 116 126 L 110 120 L 104 94 Z" fill="#1F2B3D" stroke="#475569" stroke-width="0.8" />
+        <!-- Breast Pocket + Pocket Square (wearer's left = near side!) -->
+        <polygon points="103,107 109,103.8 111.5,107" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.5" />
+        <line x1="102" y1="107.5" x2="112" y2="107.5" stroke="#475569" stroke-width="1.2" stroke-linecap="round" />
+        <line x1="99" y1="147" x2="112" y2="147.5" stroke="#475569" stroke-width="1.2" stroke-linecap="round" />
+        <path d="M 86 87 C 89 83, 106 83, 110 87 L 109 90 C 102 90.5, 92 90.5, 86 89.5 Z" fill="#1F2B3D" stroke="#475569" stroke-width="0.8" />
+      </g>
+      <ellipse cx="99.5" cy="155" rx="6" ry="5.8" fill="#FADBC2" />
+      <circle cx="102.5" cy="152.5" r="2.6" fill="#ECC3A3" />
+      <path d="M 92.5 148 L 103.5 148 L 103 152 L 93 152 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.7" />
+      <path d="M 95 88 C 87 91, 84 98, 84 108 L 91.5 148.5 L 104.5 148.5 L 103 106 C 103 96, 101 90, 95 88 Z" fill="url(#suitSleeveL)" stroke="#141C28" stroke-width="1.15" stroke-linejoin="round" />
+    </g>
+    <text x="100" y="258" text-anchor="middle" class="deg">270&#176;</text>
+    <text x="100" y="270" text-anchor="middle" class="vname">Left Profile (Pocket)</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- 315 DEG - FRONT THREE-QUARTER LEFT (wearer's left pocket near!)       -->
+  <!-- ===================================================================== -->
+  <g id="view-315" transform="translate(743, 358)">
+    <g transform="translate(200, 0) scale(-1, 1)">
+      <ellipse cx="100" cy="236" rx="58" ry="8.5" fill="url(#shadowGrad)" />
+      <g>
+        <path d="M 106 232.5 Q 119 235 133 232.5 L 133 234.5 Q 119 237 106 234.5 Z" fill="#100E0E" />
+        <path d="M 107 232.5 C 107 226, 112 222.5, 119 222.5 C 126 222.5, 132 226.5, 132.5 232.5 Q 119 234.5 107 232.5 Z" fill="#1A1615" stroke="#100E0E" stroke-width="0.7" />
+      </g>
+      <path d="M 104 158 L 127 158 L 127 223 Q 117 225 107 223 L 103 175 Z" fill="#1B2534" stroke="#121924" stroke-width="1.1" />
+      <path d="M 124 94 Q 140 120 140 148 L 130 148 Q 130 126 121 112 Z" fill="#1B2534" stroke="#121924" stroke-width="1.1" />
+      <path d="M 130.5 148 L 139.5 148 L 139 151.5 L 131 151.5 Z" fill="#E2E8F0" stroke="#94A3B8" stroke-width="0.6" />
+      <ellipse cx="135.5" cy="154" rx="5.5" ry="5.5" fill="#ECC3A3" />
+      <g>
+        <path d="M 71 232.5 Q 87 235.5 102 232.5 L 102 235 Q 87 237.5 71 235 Z" fill="#100E0E" />
+        <path d="M 72 232.5 C 72 225.5, 76.5 222, 83.5 222 C 92.5 222, 100 226.5, 101.5 232.5 Q 87 234.8 72 232.5 Z" fill="url(#shoeLeather)" stroke="#121010" stroke-width="0.7" />
+        <path d="M 85 227.5 Q 92 227 98 229.5" fill="none" stroke="#473E3B" stroke-width="0.8" stroke-linecap="round" />
+        <line x1="85" y1="224.8" x2="90.5" y2="225.3" stroke="#0C0A0A" stroke-width="0.9" stroke-linecap="round" />
+        <line x1="86" y1="226.6" x2="91.5" y2="227.1" stroke="#0C0A0A" stroke-width="0.9" stroke-linecap="round" />
+      </g>
+      <path d="M 71 158 L 105 158 L 97 224 Q 84 226 71 224 Z" fill="url(#trouserGrad)" stroke="#141C28" stroke-width="1.1" stroke-linejoin="round" />
+      <path d="M 86 168 L 84 223" stroke="#3F5069" stroke-width="0.9" opacity="0.65" />
+      <path d="M 88 85 C 88 79, 110 79, 110 85 L 109 89 C 109 83, 89 83, 89 89 Z" fill="#DDE4EC" />
+      <path d="M 92 68 C 91.5 74.5, 90.5 81.5, 89.5 89 C 96 90.5, 104 90.5, 110 89 C 108 81.5, 107.5 74.5, 106.5 68 Z" fill="#FADBC2" />
+      <path d="M 92 69 C 96.5 75, 103.5 75, 107.5 69 C 104.5 73.5, 95.5 73.5, 92 69 Z" fill="#D89E78" opacity="0.45" />
+      <ellipse cx="101" cy="56" rx="19" ry="22.5" fill="#FADBC2" />
+      <path d="M 82 54 C 79.5 55, 79 60.5, 81.5 63.2 C 82.8 63.5, 83.2 61.5, 83.2 59.5 Z" fill="#F0C7A6" stroke="#DBA47E" stroke-width="0.8" />
+      <path d="M 82 54 C 82.5 62, 86.5 70.5, 95 75 C 101 78, 110 77.5, 115 73.5 C 118.5 70, 120 63, 120 57 C 119 63, 116.5 69, 111.5 72.5 C 107 75, 100 75, 95 73 C 87.5 70, 83.5 62, 82 54 Z" fill="url(#beardGrad)" />
+      <path d="M 96 71.5 C 98 76.5, 103 79.5, 106 79.5 C 109.5 79.5, 113 76.5, 114.5 71.5 C 110.5 74.5, 100.5 74.5, 96 71.5 Z" fill="#121417" />
+      <polygon points="81.5,49 83,56 82,56" fill="#1B1E24" />
+      <g>
+        <path d="M 80 51 C 79 44, 83 38, 88 35 L 86 47 C 83 51, 80.5 54, 80 51 Z" fill="#16181D" />
+        <path d="M 70 53 C 64 47, 64 38, 69 31 C 68 24, 74 18, 81 15 C 88 11, 96 11, 103 13 C 109 11, 116 14, 121 19 C 127 23, 129 31, 126 39 C 129 45, 127 52, 123 55 C 120 51, 117 47, 112 45 C 107 44, 103 47, 98 47 C 93 47, 90 44, 86 48 C 83 52, 82 58, 79 62 C 75 64, 71 60, 70 53 Z" fill="url(#curlyHairGrad)" />
+        <g fill="#1B2028">
+          <path d="M 80 18 C 82 11, 91 10, 95 16 C 90 17, 84 19, 80 18 Z" />
+          <path d="M 94 14 C 99 8, 108 9, 110 15 C 104 16, 98 16, 94 14 Z" />
+          <path d="M 108 15 C 114 11, 121 15, 121 20 C 117 20, 112 18, 108 15 Z" />
+          <path d="M 71 25 C 65 24, 63 33, 69 36 C 69 31, 70 27, 71 25 Z" />
+          <path d="M 67 37 C 61 40, 62 50, 69 51 C 68 46, 67 41, 67 37 Z" />
+          <path d="M 69 51 C 65 55, 68 63, 75 62 C 73 58, 71 54, 69 51 Z" />
+          <path d="M 122 26 C 128 25, 130 33, 125 36 C 125 32, 124 28, 122 26 Z" />
+        </g>
+        <g fill="#272E3A">
+          <path d="M 75 30 C 81 24, 90 25, 92 31 C 86 35, 79 36, 75 30 Z" />
+          <path d="M 73 41 C 79 37, 86 40, 86 46 C 81 49, 75 47, 73 41 Z" />
+          <path d="M 95 22 C 102 18, 110 19, 113 25 C 106 28, 99 27, 95 22 Z" />
+          <path d="M 103 29 C 109 25, 116 26, 118 32 C 112 35, 106 34, 103 29 Z" />
+        </g>
+        <path d="M 88 45 C 86 53, 92 61, 96 58 C 97 53, 93 48, 88 45 Z" fill="#1C2129" />
+        <path d="M 95 44 C 94 52, 100 60, 104 56 C 105 51, 101 46, 95 44 Z" fill="#212732" />
+        <path d="M 104 44 C 103 52, 109 59, 113 55 C 114 50, 110 46, 104 44 Z" fill="#181C23" />
+        <path d="M 113 45 C 112 52, 117 59, 121 56 C 122 51, 118 47, 113 45 Z" fill="#1C2129" />
+        <g stroke="#3E4859" stroke-width="1.2" fill="none" stroke-linecap="round">
+          <path d="M 84 19 C 89 15, 95 18, 93 23" />
+          <path d="M 98 16 C 104 13, 109 17, 107 22" />
+          <path d="M 73 29 C 68 33, 69 39, 75 39" />
+          <path d="M 72 42 C 67 45, 69 52, 74 51" />
+        </g>
+      </g>
+      <g>
+        <path d="M 84 86 C 74 89, 65 94, 63 100 L 70 124 L 68 164 Q 88 169 108 166 L 111 160 L 114 165 Q 124 167 131 163 L 129 124 L 134 99 C 130 93, 122 88, 114 86 Z" fill="url(#suitSideL)" stroke="#141C28" stroke-width="1.2" stroke-linejoin="round" />
+        <polygon points="97,86 116,86 110,127" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.7" />
+        <polygon points="107,89 111.5,89 111,94 107.5,94" fill="#7F161D" />
+        <polygon points="107.6,94 110.9,94 112.5,118 110,126 106.8,118" fill="url(#tieGrad)" />
+        <polygon points="96,86 108,91 102,95 94,89" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8" />
+        <polygon points="116,86 110,91 114,94 118,89" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8" />
+        <path d="M 95 86 L 88 100 L 92 103 L 89 107 L 109 129 L 107 125 L 95 86 Z" fill="#1F2B3D" stroke="#475569" stroke-width="0.8" stroke-linejoin="round" />
+        <path d="M 116 86 L 122 100 L 119 103 L 121 107 L 111 129 L 113 124 L 116 86 Z" fill="#1F2B3D" stroke="#475569" stroke-width="0.8" stroke-linejoin="round" />
+        <line x1="110.5" y1="128" x2="110.5" y2="160" stroke="#141C28" stroke-width="1" />
+        <circle cx="110.5" cy="133" r="1.6" fill="#111827" stroke="#64748B" stroke-width="0.6" />
+        <circle cx="110.5" cy="147" r="1.6" fill="#111827" stroke="#64748B" stroke-width="0.6" />
+        <!-- Breast Pocket + Pocket Square (NEAR side = wearer's left!) -->
+        <polygon points="84,107 91,103.5 94,107" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.5" />
+        <line x1="83" y1="107.5" x2="95" y2="107.5" stroke="#475569" stroke-width="1.3" stroke-linecap="round" />
+        <line x1="78" y1="147" x2="94" y2="148.5" stroke="#475569" stroke-width="1.2" stroke-linecap="round" />
+      </g>
+      <ellipse cx="67.5" cy="155" rx="6.2" ry="5.8" fill="#FADBC2" />
+      <circle cx="71.5" cy="152.5" r="2.7" fill="#ECC3A3" />
+      <path d="M 61.5 148 L 72.5 148 L 72 152 L 62 152 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.7" />
+      <path d="M 81 88 C 70 91, 61 97, 59 106 Q 55 128 60.5 148.5 L 73 148.5 Q 72 128 77 109 C 78 100, 81 93, 81 88 Z" fill="url(#suitSleeveL)" stroke="#141C28" stroke-width="1.15" stroke-linejoin="round" />
+    </g>
+    <text x="100" y="258" text-anchor="middle" class="deg">315&#176;</text>
+    <text x="100" y="270" text-anchor="middle" class="vname">Front 3/4 Left</text>
+  </g>
+
+  <!-- Footer QC Note -->
+  <g id="sheet-footer">
+    <line x1="0" y1="646" x2="980" y2="646" stroke="#D9E2EC" stroke-width="1" />
+    <text x="20" y="665" class="sub">TAILORED SUIT VARIANT: Head, hair, beard, neck, and No-Tasweer geometry locked verbatim to source bro. Breast pocket + pocket square tracked on wearer's left (0&#176;/315&#176;/270&#176;, foreshortened 45&#176;, occluded 90&#176;-225&#176;).</text>
+  </g>
+</svg>

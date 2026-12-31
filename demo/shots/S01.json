@@ -1,0 +1,14 @@
+{
+  "callouts": [
+    {
+      "label": "Deploy widget",
+      "bbox": [
+        1560.0,
+        850.0,
+        220.0,
+        74.0
+      ],
+      "tone": "amber"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "callouts": [
+    {
+      "label": "Deploy nav",
+      "bbox": [
+        24,
+        160,
+        272,
+        56
+      ],
+      "tone": "amber"
+    },
+    {
+      "label": "Production chip",
+      "bbox": [
+        376,
+        40,
+        231.0,
+        44
+      ],
+      "tone": "amber"
+    }
+  ]
+}
