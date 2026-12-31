@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/tutorial-vids-logo.svg" alt="Tutorial-Vids logo" width="180">
+</p>
+
 # tutorial-vids
 
 > *"Nobody is reading `Handbook_FINAL_v7(2).pdf` (Page 1 of 84). Turn it into an MP4 so they can at least watch it at 2x speed."*
