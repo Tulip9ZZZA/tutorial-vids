@@ -1,5 +1,7 @@
 # tutorial-vids
 
+> *"Nobody is reading `Handbook_FINAL_v7(2).pdf` (Page 1 of 84). Turn it into an MP4 so they can at least watch it at 2x speed."*
+
 Turn human SOP steps, live Playwright captures, and voiceovers into zero-overlap 1080p MP4 videos or self-contained ~1 MB interactive HTML players, built for the agentic AI era.
 
 MIT-licensed and deterministic from script to final frame. Every run compiles your SOP into a validated `timeline.json`, checks layout bounds and caption wrapping in a pre-render QA gate, and outputs either a standard H.264/AAC MP4 or a single HTML file you can drop into docs, Slack, or a GitHub release.
@@ -12,6 +14,14 @@ MIT-licensed and deterministic from script to final frame. Every run compiles yo
 | Faceless 2D turnaround character from `assets/character-atlas-8view.svg`, locked to a 2 px crown-alignment tolerance across poses. | Full-width centered UI viewport and caption pill with no presenter card. |
 
 Atlas crown alignment is verified automatically during QA (`docs/images/presenter-atlas-check.png`).
+
+## Real-world example: Mirror Foundation
+
+Built for the Mirror Foundation team (`SOP-MF-VID-001`) to turn their 2D video production SOP into a repeatable Thai-language 16:9 tutorial. Any teammate can follow the 3-step workflow (install the `mirror-2d-cinema` skill, generate the storyboard and Thai voiceover script, then render audio in Google AI Studio into a finished MP4) without sitting through a live walkthrough.
+
+| 1. Workflow overview | 2. Storyboard and Thai script | 3. Google AI Studio TTS |
+| :---: | :---: | :---: |
+| ![Mirror Foundation SOP overview](docs/images/showcase-mirror-overview.png) | ![Mirror Foundation storyboard and Thai script](docs/images/showcase-mirror-script.png) | ![Mirror Foundation Google AI Studio TTS step](docs/images/showcase-mirror-tts.png) |
 
 ## Quick start (CLI)
 
